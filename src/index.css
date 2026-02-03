@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* Un fondo gris perla muy sutil y luminoso */
+  background: linear-gradient(to bottom right, #f8fafc, #e2e8f0);
+  font-family: 'Inter', sans-serif;
+  color: #334155; /* Slate-700 para texto general */
+}
